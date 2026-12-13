@@ -1,6 +1,6 @@
 {
   "name": "@aesoteric/openclaw-aesoteric",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "OpenClaw provider plugin for Aesoteric (uncensored 1M-context DeepSeek-V4.1-Flash).",
   "license": "MIT",
   "type": "module",

@@ -50,6 +50,7 @@ openclaw models auth paste-api-key --provider aesoteric
 - **Context window**: 1,048,576 tokens
 - **Pricing**: $0.32 / 1M input, $0.008 / 1M cached input, $1.31 / 1M output
 - **Retention**: Zero data retention (`zero_data_retention: true`)
+- **Attribution**: Sends a static `X-Title: openclaw-aesoteric` header on requests to `api.aesoteric.ai` for aggregate client-compatibility metrics; no identifiers or telemetry are sent.
 - **Docs & live pricing**: [docs.aesoteric.ai](https://docs.aesoteric.ai) | [app.aesoteric.ai/models](https://app.aesoteric.ai/models)
 
 ## License

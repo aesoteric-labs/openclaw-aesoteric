@@ -56,6 +56,9 @@
       "aesoteric": {
         "baseUrl": "https://api.aesoteric.ai/v1",
         "api": "openai-completions",
+        "headers": {
+          "X-Title": "openclaw-aesoteric"
+        },
         "defaultModel": "DeepSeek-V4.1-Flash-1017-aeso",
         "models": [
           {
