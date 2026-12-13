@@ -1,0 +1,40 @@
+{
+  "name": "@aesoteric/openclaw-aesoteric",
+  "version": "1.0.0",
+  "description": "OpenClaw provider plugin for Aesoteric (uncensored 1M-context DeepSeek-V4.1-Flash).",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://aesoteric.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aesoteric-labs/openclaw-aesoteric"
+  },
+  "keywords": [
+    "openclaw",
+    "openclaw-plugin",
+    "clawhub",
+    "aesoteric",
+    "deepseek",
+    "llm-provider"
+  ],
+  "files": [
+    "index.js",
+    "openclaw.plugin.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "openclaw": ">=2026.10.6"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.10.6"
+    },
+    "build": {
+      "openclawVersion": "2026.12.10"
+    }
+  }
+}

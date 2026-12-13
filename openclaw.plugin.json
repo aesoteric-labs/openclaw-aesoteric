@@ -1,0 +1,115 @@
+{
+  "id": "aesoteric",
+  "categories": [
+    "models"
+  ],
+  "name": "Aesoteric",
+  "description": "OpenClaw Aesoteric provider plugin for uncensored 1M-context DeepSeek-V4.1-Flash.",
+  "activation": {
+    "onStartup": false
+  },
+  "providers": [
+    "aesoteric",
+    "aesoteric-ai"
+  ],
+  "providerNames": {
+    "aesoteric": "Aesoteric",
+    "aesoteric-ai": "Aesoteric"
+  },
+  "providerAuthAliases": {
+    "aesoteric-ai": "aesoteric"
+  },
+  "setup": {
+    "providers": [
+      {
+        "id": "aesoteric",
+        "envVars": [
+          "AESOTERIC_API_KEY"
+        ]
+      }
+    ]
+  },
+  "providerAuthChoices": [
+    {
+      "provider": "aesoteric",
+      "method": "api-key",
+      "choiceId": "aesoteric-api-key",
+      "appGuidedSecret": true,
+      "choiceLabel": "Aesoteric API key",
+      "choiceHint": "Uncensored 1M-context DeepSeek-V4.1-Flash with zero data retention",
+      "groupId": "aesoteric",
+      "groupLabel": "Aesoteric",
+      "groupHint": "Uncensored 1M-context DeepSeek-V4.1-Flash with zero data retention",
+      "optionKey": "aesotericApiKey",
+      "cliFlag": "--aesoteric-api-key",
+      "cliOption": "--aesoteric-api-key <key>",
+      "cliDescription": "Aesoteric API key"
+    }
+  ],
+  "modelCatalog": {
+    "aliases": {
+      "aesoteric-ai": {
+        "provider": "aesoteric"
+      }
+    },
+    "providers": {
+      "aesoteric": {
+        "baseUrl": "https://api.aesoteric.ai/v1",
+        "api": "openai-completions",
+        "defaultModel": "DeepSeek-V4.1-Flash-1017-aeso",
+        "models": [
+          {
+            "id": "DeepSeek-V4.1-Flash-1017-aeso",
+            "name": "DeepSeek V4.1 Flash (Uncensored 1M)",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "contextWindow": 1048576,
+            "maxTokens": 1048576,
+            "cost": {
+              "input": 0.32,
+              "output": 1.31,
+              "cacheRead": 0.008,
+              "cacheWrite": 0
+            },
+            "compat": {
+              "supportsStore": false,
+              "supportsUsageInStreaming": true,
+              "supportsPromptCacheKey": true,
+              "supportsReasoningEffort": true,
+              "maxTokensField": "max_tokens",
+              "thinkingFormat": "openai",
+              "supportedReasoningEfforts": [
+                "none",
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ],
+              "reasoningEffortMap": {
+                "off": "none",
+                "low": "low",
+                "medium": "medium",
+                "high": "high",
+                "xhigh": "xhigh",
+                "max": "max"
+              },
+              "supportsLongCacheRetention": false
+            }
+          }
+        ]
+      }
+    },
+    "discovery": {
+      "aesoteric": "refreshable"
+    }
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}
