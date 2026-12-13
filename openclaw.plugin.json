@@ -67,7 +67,7 @@
               "image"
             ],
             "contextWindow": 1048576,
-            "maxTokens": 1048576,
+            "maxTokens": 131072,
             "cost": {
               "input": 0.32,
               "output": 1.31,
@@ -77,7 +77,7 @@
             "compat": {
               "supportsStore": false,
               "supportsUsageInStreaming": true,
-              "supportsPromptCacheKey": true,
+              "supportsPromptCacheKey": false,
               "supportsReasoningEffort": true,
               "maxTokensField": "max_tokens",
               "thinkingFormat": "openai",

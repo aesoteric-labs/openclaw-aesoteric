@@ -24,14 +24,14 @@
     "LICENSE"
   ],
   "peerDependencies": {
-    "openclaw": ">=2026.10.6"
+    "openclaw": ">=2026.12.10"
   },
   "openclaw": {
     "extensions": [
       "./index.js"
     ],
     "compat": {
-      "pluginApi": ">=2026.10.6"
+      "pluginApi": ">=2026.12.10"
     },
     "build": {
       "openclawVersion": "2026.12.10"
