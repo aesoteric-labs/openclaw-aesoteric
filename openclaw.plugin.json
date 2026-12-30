@@ -59,10 +59,10 @@
         "headers": {
           "X-Title": "openclaw-aesoteric"
         },
-        "defaultModel": "DeepSeek-V4.1-Flash-1017-aeso",
+        "defaultModel": "DeepSeek-V4.1-Flash-1214-aeso",
         "models": [
           {
-            "id": "DeepSeek-V4.1-Flash-1017-aeso",
+            "id": "DeepSeek-V4.1-Flash-1214-aeso",
             "name": "DeepSeek V4.1 Flash (Uncensored 1M)",
             "reasoning": true,
             "input": [
