@@ -13,11 +13,11 @@ export default defineSingleProviderPluginEntry({
   manifest,
   provider: {
     label: "Aesoteric",
-    docsPath: "https://docs.aesoteric.ai",
+    docsPath: "https://docs.aesoteric.ai/coding-tools",
     aliases: ["aesoteric-ai"],
     envVars: ["AESOTERIC_API_KEY"],
     manifestAuth: {
-      defaultModel: "aesoteric/DeepSeek-V4.1-Flash-1017-aeso",
+      defaultModel: "aesoteric/DeepSeek-V4.1-Flash-1214-aeso",
       noteTitle: "Aesoteric",
       noteMessage: "Create an API key at https://app.aesoteric.ai/keys.",
     },
